@@ -2,6 +2,8 @@
 
 # Photo2Skin — AI tools for Minecraft, for AI agents
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-photo2skin-photo2skin-mcp-3f192a9e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-photo2skin-photo2skin-mcp-3f192a9e)
+
 **AI tools for Minecraft: skins from a photo or prompt, AI builds, real-world maps, textures and more.**
 Connect Photo2Skin to Claude, ChatGPT, Cursor, VS Code, Gemini CLI or any MCP client and make
 Minecraft things just by chatting.
